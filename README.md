@@ -2,7 +2,7 @@
 
 Multi-account Codex worker pool. Spawns N parallel `codex` panes in a tmux
 session, each on its own `~/.codex/accounts/<email>.json` auth, all pulling
-work from a shared [Colony](https://github.com/colonyq) task queue.
+work from a shared [Colony](https://github.com/opencue/colony) task queue.
 
 Ships with:
 
@@ -51,7 +51,7 @@ Standard:
 Account / task layer:
 
 - `codex` CLI + `agent-auth` (Anthropic Codex)
-- `colony` CLI ([colonyq](https://github.com/colonyq)) for the task queue,
+- `colony` CLI ([Colony](https://github.com/opencue/colony)) for the task queue,
   plan publishing, and stranded-claim rescue.
 - One auth file per worker at `~/.codex/accounts/<email>.json`. Generate
   them with `agent-auth login` per account.
@@ -145,5 +145,14 @@ MIT. See `LICENSE`.
 
 ## Origin
 
-Extracted from [`recodeee/recodee/scripts/codex-fleet/`](https://github.com/recodeee/recodee)
+Extracted from `recodeee/recodee/scripts/codex-fleet/`
 in May 2026. Full commit history preserved via `git subtree split`.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=opencue%2Fcodex-fleetui&amp;type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/codex-fleetui&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/codex-fleetui" src="https://api.star-history.com/svg?repos=opencue/codex-fleetui&amp;type=Date">
+  </picture>
+</a>
