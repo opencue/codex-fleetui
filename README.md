@@ -147,3 +147,12 @@ MIT. See `LICENSE`.
 
 Extracted from [`recodeee/recodee/scripts/codex-fleet/`](https://github.com/recodeee/recodee)
 in May 2026. Full commit history preserved via `git subtree split`.
+
+## Star History
+
+<a href="https://github.com/opencue/codex-fleetui/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/codex-fleetui&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/codex-fleetui" src="https://api.star-history.com/svg?repos=opencue/codex-fleetui&amp;type=Date">
+  </picture>
+</a>
